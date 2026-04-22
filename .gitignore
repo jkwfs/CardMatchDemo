@@ -1,0 +1,40 @@
+﻿# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+*.suo
+*.user
+*.opendb
+*.db
+
+# Build outputs
+Debug/
+Release/
+build/
+Build/
+proj.win32/Debug.win32/
+proj.win32/Release.win32/
+cocos2d/cocos/2d/Debug.win32/
+cocos2d/cocos/2d/Release.win32/
+
+# Compiler / linker generated
+*.pdb
+*.pch
+*.obj
+*.idb
+*.ilk
+*.ipch
+*.aps
+*.tlog
+*.lastbuildstate
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Logs / temp
+*.log
+*.tmp
+.DS_Store
